@@ -1,5 +1,5 @@
 ---
-title: 
+title: Agentic Engineering makes me scared.
 date: 2026-09-16T10:00:00+01:00
 draft: false
 ---
